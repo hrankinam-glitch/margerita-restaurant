@@ -1,0 +1,115 @@
+.heading {
+    display: flex;
+    justify-content: center;
+}
+h1, h3{
+    font-family: 'Italianno', cursive;
+    font-size: 60px;
+}
+label {
+    font-family: 'Italianno', cursive;
+    font-size: 30px;
+}
+h4 {
+    position: absolute;
+    top: 15px;
+    left: 40px;
+    color: black;
+    background-color: white;
+    opacity: 0;
+}
+.container {
+    display: flex;
+}
+.item {
+    height: 90vh;
+    background-size: cover;
+    background-position: center;
+    font-family: 'Italianno', cursive;
+    flex: 1;
+    margin: 5px;
+    position: relative;
+}
+body {
+    background-color: #faf1e6;
+}
+.price {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    color: black;
+    background-color: white;
+    opacity: 0;
+}
+.par {
+    position: absolute;
+    top: 100px;
+    left: 40px;
+    background-color: white;
+    color: black;
+    opacity: 0;
+
+}
+.selected {
+    flex: 4;
+}
+.selected h4 {
+    font-size: 40px;
+    transition: all 1s ease-in;
+    opacity: 1;
+}
+.selected .par {
+    font-size: 20px;
+    transition: all 1s ease-in;
+    opacity: 1;
+}
+.selected .price {
+    font-size: 35px;
+    transition: all 1s ease;
+    opacity: 1;
+}
+.text-input {
+    background-color: #faf1e6;
+    border: none;
+    padding: 12px 20px;
+}
+.btn {
+    font-family: 'Italianno', cursive;
+    font-size: 30px;
+    background-color: rgb(76, 53, 53);
+    width: 25%;
+    color: whitesmoke;
+}
+.one {
+    background-image: url('https://cdn.glitch.global/04ed590e-4984-4562-be75-79f35ec6dd8d/1.avif?v=1704834810612');
+    }
+    
+    .two {
+    background-image: url('https://cdn.glitch.global/04ed590e-4984-4562-be75-79f35ec6dd8d/3.avif?v=1704834818879');
+    }
+    
+    .three {
+    background-image: url('https://cdn.glitch.global/04ed590e-4984-4562-be75-79f35ec6dd8d/4.avif?v=1704834822852');
+    }
+    
+    .four {
+    background-image: url('https://cdn.glitch.global/04ed590e-4984-4562-be75-79f35ec6dd8d/2.avif?v=1704834814891');
+    }
+    
+    .five {
+    background-image: url('https://cdn.glitch.global/04ed590e-4984-4562-be75-79f35ec6dd8d/5.avif?v=1704834826425');
+    }
+@media all and (max-width:500px) {
+  .container {
+    flex-direction: column;
+    height:100vh;
+  }
+  h1, h3 {
+    font-size: 35px;
+  }
+.selected .par {
+    font-size: 15px;
+  }
+  
+}
+    
